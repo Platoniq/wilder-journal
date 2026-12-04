@@ -22,7 +22,7 @@ interviewee: Prateek Gupta
 cover:
   path: /media/articles/heroes/captura-de-pantalla-2026-12-04-a-las-14.46.54.png
   mobile: /media/articles/mobile/captura-de-pantalla-2026-12-04-a-las-14.46.54.png
-  thumbnail: /media/articles/thumbnails/captura-de-pantalla-2026-12-04-a-las-12.52.29.png
+  thumbnail: /media/articles/thumbnails/captura-de-pantalla-2026-12-04-a-las-14.46.54.png
   alt: J. J. Grandville, Concert à la vapeur, Un autre monde (1844). Dominio
     público.
   credits: J. J. Grandville, Concert à la vapeur, Un autre monde (1844). Dominio
