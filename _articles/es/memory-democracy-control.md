@@ -19,7 +19,7 @@ author_uids:
 interviewee: Simone Vagnoni
 cover:
   path: /media/articles/heroes/simone.jpg
-  mobile: /assets/media/no_image-hero.png
+  mobile: /media/articles/mobile/simone.jpg
   thumbnail: /assets/media/no_image-thumbnail.png
   alt: Simone
   credits: Simone

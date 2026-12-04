@@ -17,8 +17,12 @@ author: Olivier Schulbaum
 interviewee: Simone Vagnoni
 cover:
   path: /media/articles/heroes/simone.jpg
-  mobile: /assets/media/no_image-hero.png
+  mobile: /media/articles/mobile/simone.jpg
   thumbnail: /assets/media/no_image-thumbnail.png
+related_article_uids:
+  - Against-Administrative-Obscurantism
+  - web-dubois-data
+  - coding-violence-archive
 stickers:
   layout: layout-none
   sticker_one_animation: animation-none
