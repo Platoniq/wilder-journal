@@ -35,6 +35,8 @@ What would it take to turn everyday conversations with artificial intelligence i
 
 In this conversation with Olivier Schulbaum, we explore how conversational interfaces could connect young people’s experiences with platforms such as Decidim, how consent and human oversight might shape the journey from testimony to public policy, and how AI agents could support legislative theatre. The discussion also examines the tension between political positioning and algorithmic neutrality, the role of critical knowledge corpora, and the trade-offs between technological independence and scalability.
 
+{% gallery { "simple": true, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.52.29.png"}] } %}
+
 ## **From participatory democracy to digital humans**
 
 **Olivier Schulbaum: Looking back at Mindset Revolution and Youth Mental Health Beyond Borders, what stayed with you? How does that experience connect with your move from video and media into AI?**

@@ -43,6 +43,8 @@ image:
 
 En esta conversación con Olivier Schulbaum exploramos cómo conectar las experiencias de los jóvenes con plataformas como Decidim, qué papel desempeñan el consentimiento y la supervisión humana en el paso del testimonio a la política pública y cómo los agentes de IA podrían contribuir al teatro legislativo. La entrevista aborda también las tensiones entre posicionamiento político y neutralidad algorítmica, el papel de los corpus de conocimiento crítico y los retos de la independencia tecnológica frente a la escalabilidad.
 
+{% gallery { "simple": true, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.52.29.png"}] } %}
+
 ## **De la democracia participativa a los humanos digitales**
 
 **Olivier Schulbaum: Mirando atrás, ¿qué recuerdas de Mindset Revolution y Youth Mental Health Beyond Borders? ¿Cómo conecta esa experiencia con tu paso del vídeo y los medios a la inteligencia artificial?**
