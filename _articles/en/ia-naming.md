@@ -19,8 +19,10 @@ author_uids:
 interviewee: Prateek Gupta
 cover:
   path: /media/articles/heroes/captura-de-pantalla-2026-12-04-a-las-12.52.29.png
-  mobile: /assets/media/no_image-hero.png
+  mobile: /media/articles/mobile/captura-de-pantalla-2026-12-04-a-las-12.52.29.png
   thumbnail: /assets/media/no_image-thumbnail.png
+related_article_uids:
+  - decisionmaking-unnaming-deliberative
 stickers:
   layout: layout-none
   sticker_one_animation: animation-none
