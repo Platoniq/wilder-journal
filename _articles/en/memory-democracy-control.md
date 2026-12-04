@@ -18,7 +18,7 @@ interviewee: Simone Vagnoni
 cover:
   path: /media/articles/heroes/simone.jpg
   mobile: /media/articles/mobile/simone.jpg
-  thumbnail: /assets/media/no_image-thumbnail.png
+  thumbnail: /media/articles/thumbnails/simone.jpg
 related_article_uids:
   - Against-Administrative-Obscurantism
   - web-dubois-data
