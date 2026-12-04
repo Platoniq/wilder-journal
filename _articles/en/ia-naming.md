@@ -202,3 +202,7 @@ It might say that music classes at a youth centre could encourage young people t
 **Olivier Schulbaum: We could keep working on these scenarios beyond the possible hackathon. I’m trying to secure funding to take this further. The good thing is there’s no pressure to have a product ready tomorrow.**
 
 **Prateek Gupta:** There’s definitely room for collaboration. Personally, I’m always available to participate and bounce ideas back and forth. Using RAG on our platform is more manageable; you don’t have to redo the coding every time. You can produce results quickly and connect different channels. That’s part of a bigger conversation about commercial opportunities, grants or funding.
+
+__ 
+
+All illustrations featured in this interview are taken from *Un autre monde* (1844) by J. J. Grandville (1803–1847), whose fantastical universe anticipated the Surrealist imagination through the anthropomorphism of objects, machines and impossible creatures. Public domain artworks.

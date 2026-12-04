@@ -210,3 +210,7 @@ Podría decir que las clases de música en un centro juvenil animarían a los j�
 **Olivier Schulbaum: Podríamos seguir trabajando juntos en estos escenarios más allá del posible hackatón. Estoy intentando conseguir financiación para llevarlo más lejos. Lo bueno es que no tenemos la presión de tener un producto listo mañana.**
 
 **Prateek Gupta:** Sin duda hay margen para colaborar. Personalmente, siempre estoy disponible para participar y compartir ideas. Utilizar RAG en nuestra plataforma es más manejable; no tienes que rehacer el código cada vez. Puedes obtener resultados rápidamente y conectar distintos canales. Eso formaría parte de una conversación más amplia sobre oportunidades comerciales, subvenciones o financiación.
+
+__
+
+Todas las ilustraciones de esta entrevista pertenecen a *Un autre monde* (Un mundo diferente, 1844), de J. J. Grandville (1803–1847). Su universo fantástico, precursor del imaginario surrealista, convierte objetos, máquinas y criaturas imposibles en protagonistas de una sátira sobre las convenciones sociales y las relaciones de poder. Obras de dominio público.
