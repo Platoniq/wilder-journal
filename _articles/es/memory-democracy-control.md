@@ -36,17 +36,11 @@ call_to_action: cta-newsletter
 image:
   path: /media/articles/social/simone.jpg
 ---
-# ¿Quién controla la memoria de la democracia? Una conversación con Simone Vagnoni
 
-**Entrevista de Olivier Schulbaum a Simone Vagnoni**
 
-*De los grafos de conocimiento a la emancipación tecnológica: cómo conectar los datos de la participación ciudadana sin perder de vista los desacuerdos, las emociones y la autonomía de quienes participan.*
+¿Cómo construir una memoria democrática compartida sin convertir la participación ciudadana en una nueva forma de vigilancia? Simone Vagnoni, ingeniero informático e investigador doctoral en Derecho, Ciencia y Tecnología en la Universidad de Bolonia y en Inteligencia Artificial en la Universidad Politécnica de Madrid, sitúa su trabajo en el cruce entre la computación, las ciencias cognitivas y la democracia. Su trayectoria, que abarca desde los sistemas de voto electrónico hasta el análisis de la actividad cerebral y el activismo por la justicia digital en Reclaim the Tech, converge en su investigación sobre la participación electrónica y la legislación basada en datos.
 
-{% gallery {"simple": false, "images": ["https://upload.wikimedia.org/wikipedia/commons/8/8b/Social_Network_Visualization.png"]} %}
-
-Martin Grandjean, *Social Network Visualization* (2016). [Fuente original](https://commons.wikimedia.org/wiki/File:Social_Network_Visualization.png). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-
-¿Cómo construir una memoria democrática compartida sin convertir la participación ciudadana en una nueva forma de vigilancia? [Simone Vagnoni](https://www.unibo.it/sitoweb/simone.vagnoni3/en), ingeniero informático e investigador doctoral en Derecho, Ciencia y Tecnología en la Universidad de Bolonia y en Inteligencia Artificial en la Universidad Politécnica de Madrid, sitúa su trabajo en el cruce entre la computación, las ciencias cognitivas y la democracia. Su trayectoria, que abarca desde los sistemas de voto electrónico hasta el análisis de la actividad cerebral y el activismo por la justicia digital en Reclaim the Tech, converge en su investigación sobre la participación electrónica y la legislación basada en datos.
+{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.20.08.png","alt":"Martin Grandjean, Social Network Visualization (2016).","caption":"Martin Grandjean, Social Network Visualization (2016).","credits":"CC BY-SA 4.0."}] } %}
 
 En esta conversación con Olivier Schulbaum, a partir de su trabajo sobre [grafos de conocimiento deliberativo](https://doi.org/10.1007/978-3-032-02225-7_9), exploramos cómo conectar los argumentos ciudadanos con las decisiones institucionales, preservar los desacuerdos, reconocer los saberes emocionales y experienciales desde una perspectiva interseccional y construir infraestructuras democráticas federadas. La entrevista aborda también el consentimiento, los neuroderechos y el desafío de diseñar una inteligencia artificial que favorezca la autonomía de las personas en lugar de capturar su atención.
 
@@ -90,9 +84,7 @@ Podríamos devolver a quienes participan la capacidad de entender dónde se sit�
 
 {% quote %}Podríamos devolver a quienes participan la capacidad de entender dónde se sitúa su posición argumentativa o política en el mundo.{% endquote %}
 
-{% gallery {"simple": false, "images": ["https://upload.wikimedia.org/wikipedia/commons/4/4e/Plan_of_Jeremy_Bentham%27s_panopticon_prison%2C_drawn_by_Willey_Reveley_in_1791.jpg"]} %}
-
-Willey Reveley, *Plan del panóptico de Jeremy Bentham* (1791). Reproducción: Plinio the elder (2020). [Fuente original](https://commons.wikimedia.org/wiki/File:Plan_of_Jeremy_Bentham%27s_panopticon_prison%2C_drawn_by_Willey_Reveley_in_1791.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.20.58.png","alt":"Willey Reveley, Plan del panóptico de Jeremy Bentham (1791). ","caption":"Willey Reveley, Plan del panóptico de Jeremy Bentham (1791). ","credits":"Reproducción: Plinio the elder (2020) [CC BY-SA 4.0.]"}] } %}
 
 ## **De una herramienta analítica a una infraestructura democrática federada**
 
@@ -138,9 +130,7 @@ También tiene valor democrático reconocer patrones colectivos que no siempre s
 
 {% quote %}Las emociones son nuestras brújulas ancestrales.{% endquote %}
 
-{% gallery {"simple": false, "images": ["https://upload.wikimedia.org/wikipedia/commons/3/3b/CajalHippocampus.jpeg"]} %}
-
-Santiago Ramón y Cajal, *Circuitos neuronales del hipocampo* (1911). [Fuente original](https://commons.wikimedia.org/wiki/File:CajalHippocampus.jpeg). Dominio público.
+{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.22.11.png","alt":"Santiago Ramón y Cajal, Circuitos neuronales del hipocampo (1911). ","caption":"Santiago Ramón y Cajal, Circuitos neuronales del hipocampo (1911). ","credits":"Dominio público."}] } %}
 
 ## **Consentimiento: conocer a una sociedad no equivale a hacerla participar**
 
@@ -158,9 +148,7 @@ Eso no significa que se haya pedido el consentimiento de las personas. Quizá es
 
 ## **Visualizar la deliberación: de las palabras a las relaciones**
 
-{% gallery {"simple": false, "images": ["https://tile.loc.gov/storage-services/service/pnp/ppmsca/33800/33873v.jpg"]} %}
-
-W. E. B. Du Bois, *City and Rural Population. 1890* (c. 1900). Library of Congress. [Fuente original](https://www.loc.gov/item/2013650430/). Sin restricciones de publicación conocidas según la Library of Congress; comprobar derechos aplicables en España..
+{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.22.48.png","alt":"W. E. B. Du Bois, City and Rural Population. 1890 (c. 1900).","caption":"W. E. B. Du Bois, City and Rural Population. 1890 (c. 1900).","credits":" Library of Congress."}] } %}
 
 **Olivier Schulbaum: ¿Has experimentado con visualizaciones menos textuales que permitan representar relaciones y que, potencialmente, puedan ser discutidas o cocreadas por la ciudadanía?**
 

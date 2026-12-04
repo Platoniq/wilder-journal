@@ -31,13 +31,11 @@ call_to_action: cta-newsletter
 image:
   path: /media/articles/social/simone.jpg
 ---
-# Who controls the memory of democracy? A conversation with Simone Vagnoni
 
-**Simone Vagnoni interviewed by Olivier Schulbaum**
-
-*From knowledge graphs to technological emancipation: how can we connect civic participation data without losing sight of disagreement, emotions and the autonomy of those who participate?*
 
 How can we build a shared democratic memory without turning civic participation into another form of surveillance? [Simone Vagnoni](https://www.unibo.it/sitoweb/simone.vagnoni3/en), a computer engineer and doctoral researcher in Law, Science and Technology at the University of Bologna and Artificial Intelligence at the Universidad Politécnica de Madrid, works at the intersection of computing, cognitive sciences and democracy. His background spans electronic voting systems, the analysis of brain activity and digital justice activism through Reclaim the Tech, converging in his research on e-participation and data-driven legislation.
+
+{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.20.08.png","alt":"Martin Grandjean, Social Network Visualization (2016).","caption":"Martin Grandjean, Social Network Visualization (2016).","credits":"CC BY-SA 4.0."}] } %}
 
 In this conversation with Olivier Schulbaum, drawing on his work on [deliberation knowledge graphs](https://doi.org/10.1007/978-3-032-02225-7_9), we explore how to connect citizens’ arguments with institutional decisions, preserve disagreement, recognise emotional and experiential knowledge through an intersectional lens, and build federated democratic infrastructures. The interview also addresses consent, neurorights and the challenge of designing artificial intelligence that strengthens people’s autonomy rather than capturing their attention.
 
@@ -80,6 +78,8 @@ At a greater level of complexity, we can try to assess the quality of argumentat
 We could give participants back the ability to understand where their argumentative or political position sits in the world. It would be a form of collective metacognition: knowing where we are and where we stand. The opposite is a kind of panopticon, where someone knows what everyone is doing while we ourselves have no access to that knowledge.
 
 {% quote %}We could give participants back the ability to understand where their argumentative or political position sits in the world.{% endquote %}
+
+{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.20.58.png","alt":"Willey Reveley, Plan del panóptico de Jeremy Bentham (1791). ","caption":"Willey Reveley, Plan del panóptico de Jeremy Bentham (1791). ","credits":"Reproducción: Plinio the elder (2020) [CC BY-SA 4.0.]"}] } %}
 
 ## **From an analytical tool to a federated democratic infrastructure**
 
@@ -125,6 +125,8 @@ There is also democratic value in recognising collective patterns that are not a
 
 {% quote %}Emotions are our ancestral compasses.{% endquote %}
 
+{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.22.11.png","alt":"Santiago Ramón y Cajal, Circuitos neuronales del hipocampo (1911). ","caption":"Santiago Ramón y Cajal, Circuitos neuronales del hipocampo (1911). ","credits":"Dominio público."}] } %}
+
 ## **Consent: knowing a society is not the same as enabling it to participate**
 
 **Olivier Schulbaum: What are the implications of using artificial intelligence to make needs visible when they have not been explicitly expressed?**
@@ -138,6 +140,8 @@ That does not mean people's consent has been sought. Perhaps the information was
 **Olivier Schulbaum: Active participation has a recognisable purpose. A person may want to participate in a local issue, but not necessarily a national one. In non-verbal forms of participation, obtaining that consent may be even more difficult.**
 
 {% quote %}Taking it out of context without the consent of those who produced it requires us to reflect on what we mean by participation.{% endquote %}
+
+{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.22.48.png","alt":"W. E. B. Du Bois, City and Rural Population. 1890 (c. 1900).","caption":"W. E. B. Du Bois, City and Rural Population. 1890 (c. 1900).","credits":" Library of Congress."}] } %}
 
 ## **Visualising deliberation: from words to relationships**
 
