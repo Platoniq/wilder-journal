@@ -135,7 +135,7 @@ Para esas situaciones existen respuestas preestablecidas llamadas macros, un té
 
 ## **El Joker de IA: facilitar el teatro legislativo**
 
-{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.57.54.png"}] } %}
+{% gallery { "simple": true, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.57.54.png"}] } %}
 
 **Olivier Schulbaum: Profundicemos en el Joker. Facilitar teatro legislativo es muy diferente de facilitar una asamblea ciudadana. ¿Cómo podríamos formular prompts para que una IA se comporte como un Joker de teatro legislativo: generando momentos de silencio, utilizando el humor, reformulando las cosas? Algunas personas que practican teatro legislativo me preguntaron cómo podríamos imaginar a alguien que te pone la mano en el hombro y te dice: «Oye, Bobby, esa no es la mejor manera de formularlo». ¿Cómo podría hacer eso una IA? ¿Cómo podríamos conseguir que no respondiera inmediatamente, sino que reformulara las preguntas y trabajara con lo que dice la persona?**
 

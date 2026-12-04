@@ -127,7 +127,7 @@ For those situations, there are preset answers called macros, a term from Zendes
 
 ## **The AI Joker: facilitating legislative theatre**
 
-{% gallery { "simple": false, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.57.54.png"}] } %}
+{% gallery { "simple": true, "images": [{"path":"/media/captura-de-pantalla-2026-12-04-a-las-12.57.54.png"}] } %}
 
 **Olivier Schulbaum: Let’s go further into the Joker. Facilitating legislative theatre is very different from facilitating a citizen assembly. How could we prompt an AI to behave like a legislative theatre Joker: creating moments of silence, using humour, reframing things? Practitioners asked me how we could imagine someone putting their hand on your shoulder and saying, “Hey, Bobby, that’s not the best way to formulate it.” How could AI do that? How could we make it not respond immediately, but reframe questions and work with what the human says?**
 
