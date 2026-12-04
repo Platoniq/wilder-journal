@@ -36,11 +36,19 @@ call_to_action: cta-newsletter
 image:
   path: /media/articles/social/simone.jpg
 ---
-¿Cómo construir una memoria democrática compartida sin convertir la participación ciudadana en una nueva forma de vigilancia? [Simone Vagnoni](https://www.unibo.it/sitoweb/simone.vagnoni3/en), ingeniero informático e investigador doctoral en Derecho, Ciencia y Tecnología en la Universidad de Bolonia y en Inteligencia Artificial en la Universidad Politécnica de Madrid, sitúa su trabajo en el cruce entre la computación, las ciencias cognitivas y la democracia. Su trayectoria, que abarca desde los sistemas de voto electrónico hasta el análisis de la actividad cerebral y el activismo por la justicia digital en Reclaim the Tech, converge en su investigación sobre la participación electrónica y la legislación basada en datos. En esta conversación con Olivier Schulbaum, a partir de su trabajo sobre [grafos de conocimiento deliberativo](https://doi.org/10.1007/978-3-032-02225-7_9), exploramos cómo conectar los argumentos ciudadanos con las decisiones institucionales, preservar los desacuerdos, reconocer los saberes emocionales y experienciales desde una perspectiva interseccional y construir infraestructuras democráticas federadas. La entrevista aborda también el consentimiento, los neuroderechos y el desafío de diseñar una inteligencia artificial que favorezca la autonomía de las personas en lugar de capturar su atención.
+# ¿Quién controla la memoria de la democracia? Una conversación con Simone Vagnoni
 
-## 1. De la inteligencia artificial al activismo por la justicia digital
+**Entrevista de Olivier Schulbaum a Simone Vagnoni**
 
-**Olivier Schulbaum:** ¿Cómo llegaste al ámbito de la democracia deliberativa desde la informática y la inteligencia artificial?
+*De los grafos de conocimiento a la emancipación tecnológica: cómo conectar los datos de la participación ciudadana sin perder de vista los desacuerdos, las emociones y la autonomía de quienes participan.*
+
+¿Cómo construir una memoria democrática compartida sin convertir la participación ciudadana en una nueva forma de vigilancia? [Simone Vagnoni](https://www.unibo.it/sitoweb/simone.vagnoni3/en), ingeniero informático e investigador doctoral en Derecho, Ciencia y Tecnología en la Universidad de Bolonia y en Inteligencia Artificial en la Universidad Politécnica de Madrid, sitúa su trabajo en el cruce entre la computación, las ciencias cognitivas y la democracia. Su trayectoria, que abarca desde los sistemas de voto electrónico hasta el análisis de la actividad cerebral y el activismo por la justicia digital en Reclaim the Tech, converge en su investigación sobre la participación electrónica y la legislación basada en datos.
+
+En esta conversación con Olivier Schulbaum, a partir de su trabajo sobre [grafos de conocimiento deliberativo](https://doi.org/10.1007/978-3-032-02225-7_9), exploramos cómo conectar los argumentos ciudadanos con las decisiones institucionales, preservar los desacuerdos, reconocer los saberes emocionales y experienciales desde una perspectiva interseccional y construir infraestructuras democráticas federadas. La entrevista aborda también el consentimiento, los neuroderechos y el desafío de diseñar una inteligencia artificial que favorezca la autonomía de las personas en lugar de capturar su atención.
+
+## **De la inteligencia artificial al activismo por la justicia digital**
+
+**Olivier Schulbaum: ¿Cómo llegaste al ámbito de la democracia deliberativa desde la informática y la inteligencia artificial?**
 
 **Simone Vagnoni:** Estudié ingeniería informática e inteligencia artificial porque se me daban bien las matemáticas, sentía curiosidad por los ordenadores y no sabía muy bien qué hacer. Durante la carrera entendí que eran herramientas muy poderosas que podían aplicarse a prácticamente cualquier ámbito. También empecé a interesarme mucho por la psicología, que estudié por mi cuenta, y participé durante varios años en movimientos activistas, especialmente en el ámbito educativo.
 
@@ -50,9 +58,9 @@ Las sanciones económicas tampoco tienen necesariamente un efecto suficiente. Co
 
 {% quote %}Si pueden permitirse pagar la multa, pueden permitirse incumplir la ley.{% endquote %}
 
-## 2. Grafos de conocimiento: construir una memoria democrática
+## **Grafos de conocimiento: construir una memoria democrática**
 
-**Olivier Schulbaum:** Una de las promesas de tu grafo de conocimiento (*knowledge graph*) es poder seguir los argumentos a través de distintos espacios institucionales y cívicos. ¿Qué problema democrático intentas resolver?
+**Olivier Schulbaum: Una de las promesas de tu grafo de conocimiento (*knowledge graph*) es poder seguir los argumentos a través de distintos espacios institucionales y cívicos. ¿Qué problema democrático intentas resolver?**
 
 **Simone Vagnoni:** La primera cuestión que surgió en este trabajo, junto con mis supervisores, fue la trazabilidad y el legado de los procesos participativos. Un proceso recoge muchas aportaciones y una inteligencia colectiva que puede ser también conflictiva. De ahí se puede extraer información y mapearla. Si una ley aspira a ser legítima, debe guardar alguna relación con lo que quiere la gente.
 
@@ -64,13 +72,13 @@ En un nivel de mayor complejidad, podemos intentar evaluar la calidad de la argu
 
 {% quote %}Hacer que esa información sea visible para cualquiera sería una forma de incrementar la democracia, al menos en términos de trazabilidad.{% endquote %}
 
-## 3. Del argumento individual a la metacognición colectiva
+## **Del argumento individual a la metacognición colectiva**
 
-**Olivier Schulbaum:** ¿Podríamos conectar debates de ciudades como Roma y Barcelona, identificar argumentos compartidos y ayudar a colectivos ciudadanos a reconocer posiciones afines y organizarse?
+**Olivier Schulbaum: ¿Podríamos conectar debates de ciudades como Roma y Barcelona, identificar argumentos compartidos y ayudar a colectivos ciudadanos a reconocer posiciones afines y organizarse?**
 
 **Simone Vagnoni:** Sí. Una interfaz que mapee argumentos y los formalice de una manera útil puede ayudar a la ciudadanía a comprenderlos y también a actuar.
 
-**Olivier Schulbaum:** ¿Y podríamos seguir nuestras propias contribuciones, descubrir cómo se reutilizan y reconocer si coinciden con intereses de grupos de presión que desconocíamos?
+**Olivier Schulbaum: ¿Y podríamos seguir nuestras propias contribuciones, descubrir cómo se reutilizan y reconocer si coinciden con intereses de grupos de presión que desconocíamos?**
 
 **Simone Vagnoni:** Muchas plataformas locales utilizan la seudonimización. La idea sería que pudieras reconocer tu contribución y ver hasta dónde llega, respetando la privacidad. Hay que prestar atención al riesgo de que un actor malintencionado utilice esos datos contra ti. Pero eso ya ocurre diariamente en las redes sociales.
 
@@ -78,9 +86,9 @@ Podríamos devolver a quienes participan la capacidad de entender dónde se sit�
 
 {% quote %}Podríamos devolver a quienes participan la capacidad de entender dónde se sitúa su posición argumentativa o política en el mundo.{% endquote %}
 
-## 4. De una herramienta analítica a una infraestructura democrática federada
+## **De una herramienta analítica a una infraestructura democrática federada**
 
-**Olivier Schulbaum:** El grafo permite conservar no solo las decisiones, sino también los argumentos y desacuerdos. ¿Podría convertirse en una infraestructura democrática en sí misma, en la que la ciudadanía pudiera discutir incluso su ontología, es decir, las categorías y relaciones con las que se organiza el conocimiento?
+**Olivier Schulbaum: El grafo permite conservar no solo las decisiones, sino también los argumentos y desacuerdos. ¿Podría convertirse en una infraestructura democrática en sí misma, en la que la ciudadanía pudiera discutir incluso su ontología, es decir, las categorías y relaciones con las que se organiza el conocimiento?**
 
 **Simone Vagnoni:** Mi trabajo demuestra que es posible conectar esos datos. Las ontologías, en general, se gestionan de forma colaborativa. A largo plazo, yo no soy quien decide qué significa la deliberación. Estamos trabajando en una iniciativa de estandarización vinculada al W3C para debatir de manera abierta y trazable los términos semánticos y cómo conectar dinámicamente las plataformas.
 
@@ -88,13 +96,13 @@ Actualmente mi herramienta utiliza datos estáticos que encontré en la web. En 
 
 Lo importante es que no sea una infraestructura centralizada, sino federada. Cada institución podría seguir siendo responsable de sus datos, aunque la titularidad dependerá de las políticas de cada caso. Hay distintas personas y organizaciones del ámbito de la tecnología cívica que convergen en esta idea de un espacio de datos democrático. El reto es conectar las piezas. Los datos existen y la gente puede participar, pero cuando no ve que sus aportaciones tengan efecto, acaba dejando de hacerlo.
 
-**Olivier Schulbaum:** Desde nuestra experiencia con Goteo y Decidim también pensamos la federación desde las acciones cívicas. Firmar una iniciativa, aportar conocimiento o financiar una acción judicial son formas distintas de incidencia. Hemos explorado cómo conectar plataformas para facilitar ese recorrido político de una persona, por ejemplo, pasando de apoyar una iniciativa a contribuir económicamente a ella.
+**Olivier Schulbaum: Desde nuestra experiencia con Goteo y Decidim también pensamos la federación desde las acciones cívicas. Firmar una iniciativa, aportar conocimiento o financiar una acción judicial son formas distintas de incidencia. Hemos explorado cómo conectar plataformas para facilitar ese recorrido político de una persona, por ejemplo, pasando de apoyar una iniciativa a contribuir económicamente a ella.**
 
 {% quote %}A largo plazo, yo no soy quien decide qué significa la deliberación.{% endquote %}
 
-## 5. Democracia epistémica e interseccionalidad: más allá de los argumentos
+## **Democracia epistémica e interseccionalidad: más allá de los argumentos**
 
-**Olivier Schulbaum:** ¿Cómo entiendes la democracia epistémica? ¿Crees que el conocimiento democrático puede reducirse a argumentos?
+**Olivier Schulbaum: ¿Cómo entiendes la democracia epistémica? ¿Crees que el conocimiento democrático puede reducirse a argumentos?**
 
 **Simone Vagnoni:** No. La formalización de los argumentos es solo una parte. Desde una perspectiva epistémica, los mejores argumentos no necesitan necesariamente contar con una mayoría, aunque queda abierta la cuestión de cómo evaluar su calidad.
 
@@ -106,9 +114,9 @@ Lo digital puede facilitar la participación de personas con dificultades de mov
 
 {% quote %}La interseccionalidad tiene que estar presente en distintas etapas de los procesos democráticos, incluso en las decisiones sobre cómo se diseña la plataforma y quién facilita el proceso.{% endquote %}
 
-## 6. Las emociones y los conocimientos que no caben en un grafo
+## **Las emociones y los conocimientos que no caben en un grafo**
 
-**Olivier Schulbaum:** Si la mayor parte de los datos que recogemos en una asamblea son textuales, ¿no corremos el riesgo de privilegiar la participación verbal, discursiva o racional y hacer menos visibles otras formas de conocimiento?
+**Olivier Schulbaum: Si la mayor parte de los datos que recogemos en una asamblea son textuales, ¿no corremos el riesgo de privilegiar la participación verbal, discursiva o racional y hacer menos visibles otras formas de conocimiento?**
 
 **Simone Vagnoni:** Podemos incorporar la deliberación presencial mediante la transcripción automática, pero el grafo sigue estando basado en texto. Podemos añadir análisis psicológicos o de falacias argumentativas, pero seguimos en el terreno de lo verbal.
 
@@ -116,15 +124,15 @@ Las emociones también tienen importancia. Son nuestras brújulas ancestrales. A
 
 También tiene valor democrático reconocer patrones colectivos que no siempre se expresan directamente mediante argumentos. Cuanta más información relevante podamos hacer visible e inspeccionable por quienes participan, mejor puede ser el proceso, siempre respetando nuestros límites cognitivos. Necesitamos formas de traducir esa información y hacerla comprensible para todo el espectro de la ciudadanía, tanto desde lo racional como desde lo emocional.
 
-**Olivier Schulbaum:** ¿Podríamos incorporar conocimientos experienciales, emocionales o corporizados junto a los argumentos? Por ejemplo, utilizando representaciones artísticas de las tensiones de una asamblea que permitan a quienes participan reconocerlas y corregirlas.
+**Olivier Schulbaum: ¿Podríamos incorporar conocimientos experienciales, emocionales o corporizados junto a los argumentos? Por ejemplo, utilizando representaciones artísticas de las tensiones de una asamblea que permitan a quienes participan reconocerlas y corregirlas.**
 
 **Simone Vagnoni:** Sí. Pensemos, por ejemplo, en la infancia, que queda en gran medida fuera del proceso democrático porque se presupone que no es suficientemente racional. Hay formas simbólicas de manifestar necesidades que podrían ayudarnos a llegar a más personas y comprender de manera más holística los problemas y sus soluciones.
 
 {% quote %}Las emociones son nuestras brújulas ancestrales.{% endquote %}
 
-## 7. Consentimiento: conocer a una sociedad no equivale a hacerla participar
+## **Consentimiento: conocer a una sociedad no equivale a hacerla participar**
 
-**Olivier Schulbaum:** ¿Qué implicaciones tiene utilizar la inteligencia artificial para hacer visibles esas necesidades que no se han expresado explícitamente?
+**Olivier Schulbaum: ¿Qué implicaciones tiene utilizar la inteligencia artificial para hacer visibles esas necesidades que no se han expresado explícitamente?**
 
 **Simone Vagnoni:** Creo que la inteligencia artificial puede contribuir a formalizar esa información. Desafortunadamente, ya hay quienes lo hacen con fines privados. La cuestión es cómo hacer públicas, de manera colectiva, informaciones que tienen un carácter colectivo, en lugar de privatizarlas y ocultarlas en beneficio de unas pocas personas.
 
@@ -132,13 +140,13 @@ Pero aquí aparece el problema del consentimiento. En mi trabajo reuní datos de
 
 Eso no significa que se haya pedido el consentimiento de las personas. Quizá esa información no estaba destinada a salir del contexto donde fue expresada. Incluso puede tratarse de algo que no se ha expresado directamente, sino que se ha inferido mediante el análisis de datos. Sacarlo de contexto sin el consentimiento de quienes lo produjeron exige una reflexión sobre qué entendemos por participación.
 
-**Olivier Schulbaum:** La participación activa tiene una finalidad reconocible. Una persona puede querer participar en un asunto local, pero no necesariamente en uno nacional. En las formas no verbales de participación, conseguir ese consentimiento puede resultar todavía más complicado.
+**Olivier Schulbaum: La participación activa tiene una finalidad reconocible. Una persona puede querer participar en un asunto local, pero no necesariamente en uno nacional. En las formas no verbales de participación, conseguir ese consentimiento puede resultar todavía más complicado.**
 
 {% quote %}Sacarlo de contexto sin el consentimiento de quienes lo produjeron exige una reflexión sobre qué entendemos por participación.{% endquote %}
 
-## 8. Visualizar la deliberación: de las palabras a las relaciones
+## **Visualizar la deliberación: de las palabras a las relaciones**
 
-**Olivier Schulbaum:** ¿Has experimentado con visualizaciones menos textuales que permitan representar relaciones y que, potencialmente, puedan ser discutidas o cocreadas por la ciudadanía?
+**Olivier Schulbaum: ¿Has experimentado con visualizaciones menos textuales que permitan representar relaciones y que, potencialmente, puedan ser discutidas o cocreadas por la ciudadanía?**
 
 **Simone Vagnoni:** Hemos enviado a una conferencia un análisis más contextualizado. Mi grafo tiene un sesgo de partida: incorporé los datos que encontré. En este otro trabajo utilizamos un contexto específico, las consultas de la plataforma oficial de la Unión Europea Have Your Say y los debates parlamentarios. Queríamos mapear si los debates cambian antes y después de las consultas, en términos de relevancia de los temas, vocabulario y posiciones respecto a determinados argumentos.
 
@@ -146,9 +154,9 @@ Yo veo el mundo de forma geométrica. Me resulta especialmente interesante trans
 
 {% quote %}Yo veo el mundo de forma geométrica. Me resulta especialmente interesante transformar las palabras en formas geométricas.{% endquote %}
 
-## 9. El derecho a preservar la memoria de la participación
+## **El derecho a preservar la memoria de la participación**
 
-**Olivier Schulbaum:** Si la deliberación se convierte en datos, también puede convertirse en objeto de control. En nuestra experiencia con la participación digital en Madrid hemos visto cómo determinadas iniciativas pierden visibilidad tras cambios en la gestión política de una plataforma. No es necesario alterar el dato: basta con desplazarlo en la interfaz. ¿Cómo garantizar que el recorrido de nuestras participaciones no pueda manipularse ni borrarse?
+**Olivier Schulbaum: Si la deliberación se convierte en datos, también puede convertirse en objeto de control. En nuestra experiencia con la participación digital en Madrid hemos visto cómo determinadas iniciativas pierden visibilidad tras cambios en la gestión política de una plataforma. No es necesario alterar el dato: basta con desplazarlo en la interfaz. ¿Cómo garantizar que el recorrido de nuestras participaciones no pueda manipularse ni borrarse?**
 
 **Simone Vagnoni:** Las tecnologías de registro distribuido, como blockchain, podrían ayudar en ese sentido. Pero también importa la accesibilidad de los datos, de los servicios y la educación necesaria para utilizarlos. Es una cuestión a la que no se presta suficiente atención.
 
@@ -156,9 +164,9 @@ Poner dificultades a la democracia es muy fácil. Una idea que me ha acompañado
 
 {% quote %}La democracia requiere muchísimo trabajo. No es el estado natural de las cosas: exige una cultura de salvaguardias.{% endquote %}
 
-## 10. Inteligencia artificial, juventud y emancipación tecnológica
+## **Inteligencia artificial, juventud y emancipación tecnológica**
 
-**Olivier Schulbaum:** Trabajamos con jóvenes sobre los efectos de la IA en su bienestar, salud mental y capacidad de decisión. ¿Qué principios técnicos o éticos deberían orientar las herramientas de IA que llegan a manos de adolescentes?
+**Olivier Schulbaum: Trabajamos con jóvenes sobre los efectos de la IA en su bienestar, salud mental y capacidad de decisión. ¿Qué principios técnicos o éticos deberían orientar las herramientas de IA que llegan a manos de adolescentes?**
 
 **Simone Vagnoni:** Las salvaguardias de la mente humana deberían aplicarse a todas las personas, no solo a menores. Yo mismo, que me considero consciente e introspectivo y he estudiado estos temas, me encuentro abriendo una red social sin darme cuenta y haciendo *scrolling* durante una hora. Es algo que nos afecta a todos, aunque debemos prestar especial atención a la infancia.
 
@@ -170,15 +178,14 @@ Actualmente ocurre más bien lo contrario: los algoritmos se diseñan para capta
 
 {% quote %}Cuando diseño plataformas, me interesa que las personas se emancipen.{% endquote %}
 
-## 11. Las matemáticas invisibles de la democracia y de la atención
+## **Las matemáticas invisibles de la democracia y de la atención**
 
-**Olivier Schulbaum:** Las matemáticas están detrás tanto de los sistemas de votación como de los algoritmos que organizan lo que vemos en redes sociales. ¿Cómo podemos ayudar a los jóvenes a entender esa relación entre matemáticas, inteligencia artificial y democracia?
+**Olivier Schulbaum: Las matemáticas están detrás tanto de los sistemas de votación como de los algoritmos que organizan lo que vemos en redes sociales. ¿Cómo podemos ayudar a los jóvenes a entender esa relación entre matemáticas, inteligencia artificial y democracia?**
 
 **Simone Vagnoni:** Las matemáticas forman parte de mi manera de ver el mundo. Otras personas lo ven de forma más narrativa. Recuerdo haber leído un artículo sobre la formalización de la voluntad colectiva de Rousseau mediante vectores. Una voluntad que pueda medirse en un contexto puede representarse geométricamente; esos vectores pueden sumarse y analizarse en un espacio multidimensional. Es complejo, pero permite pensar cómo se conectan distintos contextos y dimensiones.
 
-**Olivier Schulbaum:** En las redes sociales recibimos imágenes, opiniones y narrativas, pero no vemos las matemáticas que organizan esa experiencia. Tampoco somos necesariamente conscientes de cómo nuestros actos alimentan esas relaciones algorítmicas.
+**Olivier Schulbaum: En las redes sociales recibimos imágenes, opiniones y narrativas, pero no vemos las matemáticas que organizan esa experiencia. Tampoco somos necesariamente conscientes de cómo nuestros actos alimentan esas relaciones algorítmicas.**
 
 **Simone Vagnoni:** El punto común entre las narrativas, los algoritmos y el *scrolling* es nuestro cerebro, nuestro *wetware*. Hay cosas que nos atraen por cómo estamos constituidos. Alguien ha formalizado esos patrones o los ha extraído de los datos. Los algoritmos pueden ir ajustándose para maximizar una función, que en muchos casos es conseguir que pasemos más tiempo haciendo algo. Lo difícil es contrarrestar esa captura de la atención y dirigirla hacia algo que nos sirva.
 
 {% quote %}Lo difícil es contrarrestar esa captura de la atención y dirigirla hacia algo que nos sirva.{% endquote %}
-
