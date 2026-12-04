@@ -17,7 +17,7 @@ author_uids:
 interviewee: Leandre Williams
 cover:
   path: /media/articles/heroes/1775077605975.jpg
-  mobile: /assets/media/no_image-hero.png
+  mobile: /media/articles/mobile/1775077605975.jpg
   thumbnail: /assets/media/no_image-thumbnail.png
   alt: Leandre Williams
   credits: Leandre Williams
