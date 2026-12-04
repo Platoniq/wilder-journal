@@ -29,7 +29,7 @@ stickers:
   sticker_two_animation: animation-none
 call_to_action: cta-newsletter
 image:
-  path: /assets/media/no_image-social_media.png
+  path: /media/articles/social/simone.jpg
 ---
 How can we build a shared democratic memory without turning civic participation into another form of surveillance? [Simone Vagnoni](https://www.unibo.it/sitoweb/simone.vagnoni3/en), a computer engineer and doctoral researcher in Law, Science and Technology at the University of Bologna and Artificial Intelligence at the Universidad Politécnica de Madrid, works at the intersection of computing, cognitive sciences and democracy. His background spans electronic voting systems, the analysis of brain activity and digital justice activism through Reclaim the Tech, converging in his research on e-participation and data-driven legislation. In this conversation with Olivier Schulbaum, drawing on his work on [deliberation knowledge graphs](https://doi.org/10.1007/978-3-032-02225-7_9), we explore how to connect citizens’ arguments with institutional decisions, preserve disagreement, recognise emotional and experiential knowledge through an intersectional lens, and build federated democratic infrastructures. The interview also addresses consent, neurorights and the challenge of designing artificial intelligence that strengthens people’s autonomy rather than capturing their attention.
 

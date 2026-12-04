@@ -34,7 +34,7 @@ stickers:
   sticker_two_animation: animation-none
 call_to_action: cta-newsletter
 image:
-  path: /assets/media/no_image-social_media.png
+  path: /media/articles/social/simone.jpg
 ---
 ¿Cómo construir una memoria democrática compartida sin convertir la participación ciudadana en una nueva forma de vigilancia? [Simone Vagnoni](https://www.unibo.it/sitoweb/simone.vagnoni3/en), ingeniero informático e investigador doctoral en Derecho, Ciencia y Tecnología en la Universidad de Bolonia y en Inteligencia Artificial en la Universidad Politécnica de Madrid, sitúa su trabajo en el cruce entre la computación, las ciencias cognitivas y la democracia. Su trayectoria, que abarca desde los sistemas de voto electrónico hasta el análisis de la actividad cerebral y el activismo por la justicia digital en Reclaim the Tech, converge en su investigación sobre la participación electrónica y la legislación basada en datos. En esta conversación con Olivier Schulbaum, a partir de su trabajo sobre [grafos de conocimiento deliberativo](https://doi.org/10.1007/978-3-032-02225-7_9), exploramos cómo conectar los argumentos ciudadanos con las decisiones institucionales, preservar los desacuerdos, reconocer los saberes emocionales y experienciales desde una perspectiva interseccional y construir infraestructuras democráticas federadas. La entrevista aborda también el consentimiento, los neuroderechos y el desafío de diseñar una inteligencia artificial que favorezca la autonomía de las personas en lugar de capturar su atención.
 
