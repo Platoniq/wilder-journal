@@ -19,6 +19,10 @@ cover:
   path: /media/articles/heroes/1775077605975.jpg
   mobile: /assets/media/no_image-hero.png
   thumbnail: /assets/media/no_image-thumbnail.png
+related_article_uids:
+  - IA-naming
+  - ahmed
+  - decisionmaking-unnaming-deliberative
 stickers:
   layout: layout-none
   sticker_one_animation: animation-none
