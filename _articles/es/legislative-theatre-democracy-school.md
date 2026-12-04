@@ -32,7 +32,7 @@ stickers:
   sticker_two_animation: animation-none
 call_to_action: cta-donate
 image:
-  path: /assets/media/no_image-social_media.png
+  path: /media/articles/social/1775077605975.jpg
 ---
 En el momento de esta conversación, Will, de 17 años, cursaba estudios preuniversitarios (sixth form), compaginaba su formación con la interpretación y seguía implicado en el [piloto de teatro legislativo liderado por jóvenes de INSPIRE en West Midlands](https://participate.inspiredemocracy.eu/processes/WestMidlands). Tras incorporarse al proceso a los 15 años, había sido seleccionado como asesor juvenil de Mission 44, la organización de acción social fundada por Lewis Hamilton. Su experiencia conecta la práctica artística, la implicación política y el desarrollo de capacidades democráticas entre los jóvenes.
 

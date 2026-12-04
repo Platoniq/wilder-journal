@@ -29,7 +29,7 @@ stickers:
   sticker_two_animation: animation-none
 call_to_action: cta-donate
 image:
-  path: /assets/media/no_image-social_media.png
+  path: /media/articles/social/1775077605975.jpg
 ---
 What happens when young people stop being the subjects of public policy and become its authors? At the time of this conversation, Will, aged 17, was completing sixth form, pursuing acting and continuing his involvement in the [INSPIRE youth-led legislative theatre pilot in the West Midlands](https://participate.inspiredemocracy.eu/processes/WestMidlands). Having joined the process at 15, he had subsequently been selected as a youth adviser for Mission 44, the social action charity founded by Lewis Hamilton. His experience connects artistic practice, political engagement and the development of young people's democratic capabilities.
 
