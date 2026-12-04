@@ -38,7 +38,7 @@ En el momento de esta conversación, Will, de 17 años, cursaba estudios preuniv
 
 ## **De participar a representar las voces de los jóvenes**
 
-{% gallery { "simple": false, "images": [{"path":"/media/photo_2025-05-07_08-10-13.jpg","alt":"“You’re Fried: the Realities of Youth Employment” ","caption":"“You’re Fried: the Realities of Youth Employment” ","credits":"INSPIRE West Midlands Participatory Process "}] } %}
+{% gallery { "simple": false, "images": [{"path":"/media/photo_2025-05-07_08-10-13.jpg","alt":"“You’re Fried: the Realities of Youth Employment”. INSPIRE West Midlands Participatory Process ","caption":"“You’re Fried: the Realities of Youth Employment”. INSPIRE West Midlands Participatory Process","credits":" Bucuria Maria Polodeanu @reelmasterproduction"}] } %}
 
 **Olivier Schulbaum: ¿Cómo te ha ido desde que nos vimos en Birmingham hace casi un año?**
 
@@ -125,6 +125,8 @@ Cuando invitamos a los responsables políticos a subir al escenario, observé qu
 **Will:** Es una muy buena idea. Podría haber cambiado el efecto de toda la obra. Imagina que, a medida que avanza la representación, aparecen en una pantalla citas anónimas del público que muestran lo que piensan personas reales. Nos habría ayudado a recoger más datos, porque probablemente hubo muchas reflexiones que no escuchamos de quienes no levantaron la mano. No es una crítica a los métodos que utilizamos, que fueron muy buenos para incorporar a la conversación tanto a los responsables políticos como a la ciudadanía.
 
 ## **Medir el cambio que prometen las políticas públicas**
+
+{% gallery { "simple": false, "images": [{"path":"/media/dsc05885.jpg","alt":"“You’re Fried: the Realities of Youth Employment”. INSPIRE West Midlands Participatory Process ","caption":"“You’re Fried: the Realities of Youth Employment”. INSPIRE West Midlands Participatory Process ","credits":" Bucuria Maria Polodeanu @reelmasterproduction"}] } %}
 
 **Olivier Schulbaum: ¿Podríamos visualizar los cambios que una recomendación podría generar en cuatro años, comparando los datos anteriores al proceso con los resultados esperados si se adoptara la política?**
 

@@ -123,6 +123,8 @@ When we brought policymakers onto the stage, I noticed that they were thinking a
 
 ## **Measuring the change that policies promise**
 
+{% gallery { "simple": false, "images": [{"path":"/media/dsc05885.jpg","alt":"“You’re Fried: the Realities of Youth Employment”. INSPIRE West Midlands Participatory Process ","caption":"“You’re Fried: the Realities of Youth Employment”. INSPIRE West Midlands Participatory Process ","credits":" Bucuria Maria Polodeanu @reelmasterproduction"}] } %}
+
 **Olivier Schulbaum: Could we visualise the changes a recommendation might bring over four years, comparing data before the process with projected outcomes if a policy were adopted?**
 
 **Will:** I think so. When we interviewed employers and policymakers three or four months later to see whether they'd followed through on recommendations and amendments, some didn't really feel a need to do so. One even asked whether we were a pressure group. That's not what we're there for. We want them to be part of the change in the region and the community we're trying to build for young people.
