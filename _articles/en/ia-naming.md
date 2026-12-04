@@ -29,7 +29,7 @@ stickers:
   sticker_two_animation: animation-none
 call_to_action: cta-contact
 image:
-  path: /media/articles/social/captura-de-pantalla-2026-12-04-a-las-12.52.29.png
+  path: /media/articles/social/captura-de-pantalla-2026-12-04-a-las-14.46.54.png
 ---
 What would it take to turn everyday conversations with artificial intelligence into opportunities for democratic participation? Originally from India, Prateek Gupta has moved from video and media into the development of conversational AI while completing his university studies. In 2024, he was a peer digital designer on the [Mindset Revolution team](https://blog.bham.ac.uk/cuwb/2024/06/14/manchester-barcelona-calling-dr-sonia-bussu-and-peer-researchers-place-young-people-at-the-forefront-of-policy-change-in-mental-health/), as documented in a University of Birmingham blog post. His experience of participatory democracy in Barcelona through Mindset Revolution and Youth Mental Health Beyond Borders informs his interest in digital humans and their potential to make civic participation more accessible.
 
