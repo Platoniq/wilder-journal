@@ -169,6 +169,8 @@ I imagine a circle where everyone writes something on a piece of paper, mixes th
 
 ## **Bringing opposing experiences into the same room**
 
+{% gallery { "simple": false, "images": [{"path":"/media/1762523543883.jpg","alt":"Shaping Standards for Youth Friendly Employers","caption":"Shaping Standards for Youth Friendly Employers","credits":"Sandwell College, 2025"}] } %}
+
 **Olivier: Could we bring people with the most polarised views from an online debate into a room and use arts-based methods to help them engage? Legislative theatre usually centres those most affected, but what about those who would oppose their recommendations?**
 
 **Leandre:** That's something that was lacking. We had people who were affected, but it would also be good to hear from people who feel that nothing affects them. I like the idea that the reason you don't want politics to change is because it doesn't directly affect you. Including that other side would not just be about educating people but also understanding differences in life experience. It would be good for the data too.

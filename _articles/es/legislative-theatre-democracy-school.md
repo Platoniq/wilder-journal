@@ -172,6 +172,8 @@ Me imagino un círculo en el que cada persona escribe algo en un papel, se mezcl
 
 ## **Reunir experiencias opuestas en un mismo espacio**
 
+{% gallery { "simple": false, "images": [{"path":"/media/1762523543883.jpg","alt":"Shaping Standards for Youth Friendly Employers","caption":"Shaping Standards for Youth Friendly Employers","credits":"Sandwell College, 2025"}] } %}
+
 **Olivier: ¿Podríamos reunir físicamente a las personas con las posiciones más polarizadas de un debate en línea y utilizar métodos artísticos para que dialoguen? El teatro legislativo suele partir de las personas más afectadas, pero ¿qué ocurre con quienes se opondrían a sus recomendaciones?**
 
 **Leandre:** Es algo que también faltaba. Teníamos a las personas afectadas, pero sería bueno escuchar a quienes sienten que nada les afecta. Me gusta esa idea de que, si no quieres que cambie la política, es porque no te afecta directamente. Incorporar esa otra parte no sería solo una cuestión de educar a las personas, sino también de comprender mejor las diferencias entre sus experiencias vitales. También sería bueno para los datos.
