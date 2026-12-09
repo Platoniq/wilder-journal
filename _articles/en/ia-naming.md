@@ -8,7 +8,7 @@ date: 2026-12-04T12:51:00.000+01:00
 date-updated: 2026-12-04T12:51:00.000+01:00
 article-order: 3
 uid: IA-naming
-title: "# Can AI listen without speaking for us? A conversation with Prateek Gupta"
+title: Can AI listen without speaking for us? A conversation with Prateek Gupta
 description: What would it take to turn everyday conversations with artificial
   intelligence into opportunities for democratic participation? Originally from
   India, Prateek Gupta has moved from video and media into the development of
