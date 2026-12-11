@@ -47,7 +47,7 @@ En esta conversación, explora cómo conectar las experiencias de los jóvenes c
 
 ## **De la democracia participativa a los humanos digitales**
 
-**Olivier Schulbaum: Mirando atrás, ¿qué recuerdas de Mindset Revolution y Youth Mental Health Beyond Borders? ¿Cómo conecta esa experiencia con tu paso del vídeo y los medios a la inteligencia artificial?**
+**Olivier Schulbaum: Mirando atrás, ¿qué recuerdas de [Mindset Revolution](https://journal.platoniq.net/es/wilder-journal-2/futures/revolutionmindset/) y [Youth Mental Health Beyond Borders](https://journal.platoniq.net/es/wilder-journal-2/futures/grimoire-democracy/) (dos proyectos diseñados para que los jóvenes creen sus propios espacios de participación, en los que puedan construir una voz colectiva alrededor de la salud mental)? ¿Cómo conecta esa experiencia con tu paso del vídeo y los medios a la inteligencia artificial?**
 
 **Prateek Gupta:** Estoy bien, muy ocupado, terminando la universidad. Llevo unos dos años trabajando en esta empresa y siento que estoy avanzando. Cuando estuve en Barcelona participando en el proceso de democracia participativa, me pareció muy relevante porque vengo de la India y he visto de cerca los problemas a los que se enfrentan los jóvenes. Siempre había deseado que tuviéramos acceso a algo así. Al participar, sentí que era algo que se podía construir, que debía existir y que realmente podía ayudar a quienes lo necesitan.
 

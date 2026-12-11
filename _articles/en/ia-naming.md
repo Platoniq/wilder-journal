@@ -39,7 +39,7 @@ In this conversation, we explore how conversational interfaces could connect you
 
 ## **From participatory democracy to digital humans**
 
-**Olivier Schulbaum: Looking back at Mindset Revolution and Youth Mental Health Beyond Borders, what stayed with you? How does that experience connect with your move from video and media into AI?**
+**Olivier Schulbaum: Looking back at [Mindset Revolution](https://journal.platoniq.net/en/wilder-journal-2/futures/revolutionmindset/) and [Youth Mental Health Beyond Borders](https://journal.platoniq.net/en/wilder-journal-2/futures/grimoire-democracy/) (two projects designed to enable young people to create their own spaces for participation, where they can develop a collective voice on the issue of mental health), what stayed with you? How does that experience connect with your move from video and media into AI?**
 
 **Prateek Gupta:** I’m good, very busy, finishing university. I’ve been working at this company for about two years now, and I feel like I’m progressing. When I was in Barcelona for the participatory democracy process, it felt very relevant because I come from India and I’ve seen the problems young people face up close. I’d always wished we had access to something like that. Being part of it felt like something that could be built, something that should exist and could really help people in need.
 
