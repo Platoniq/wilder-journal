@@ -66,64 +66,33 @@ Mientras que en el discurso público la atención suele centrarse en los modelos
 
 Por lo tanto, si bien ChatGPT capturó el imaginario del público, este libro hablará de la IA en un sentido más amplio. Empresas, no consumidores; tokens, no texto; multimodalidad, no lenguaje; razonamiento, no repetición mecánica; agentes, no respuestas; y sistemas, no modelos: estas son solo algunas de las formas en que debemos considerar la IA más allá de ChatGPT. También conviene señalar la investigación en curso sobre diferentes arquitecturas –modelos de espacio de estados, redes neuronales líquidas, modelos xLSTM, modelos Titan, entre otros– en un intento por superar algunas de las limitaciones del transformer.\[28] Los modelos de difusión y los modelos de mundo, en particular, parecen ser vías prometedoras para superar algunos de los límites de la arquitectura transformer. Todo esto significa que los chatbots son un indicador deficiente para señalar hacia dónde se dirige la IA; y tanto sus críticos como sus defensores deberían asegurarse de que tienen en mente el objetivo correcto.
 
-**LA PILA DE IA GENERATIVA**
-
-Ahora que tenemos una idea de lo que significa la IA contemporánea, ¿cuál es el panorama desde una perspectiva económica? Un vistazo rápido a las noticias financieras revela una serie confusa y compleja de start-ups, empresas establecidas que se transforman rápidamente, nuevos avances técnicos y el lanzamiento casi diario de productos novedosos. ¿Cómo podemos dar sentido a esta diversidad de elementos en medio de un cambio tecnológico tan intenso y veloz? Si pensamos en términos de una pila o estructura vertical \[stack], podemos situar el entorno de la IA generativa organizado en cuatro capas diferentes: de abajo hacia arriba, estas son el hardware, la infraestructura, los modelos y las aplicaciones. Algunas empresas ocupan solamente una de estas capas, mientras que otras están mucho más integradas verticalmente.
-
 **NOTAS**
 
 1. Jan Hatzius y otros, “The Potentially Large Effects of Artificial Intelligence on Economic Growth”, Goldman Sachs, 26 de marzo de 2023, disponible en gspublishing.com.
-
 2. ARK Invest, “Big Ideas 2024”, 2024, disponible en ark-invest.com; Marc Andreessen, “Why AI Will Save the World”, Andreessen Horowitz, 6 de junio de 2023, disponible en a16z.com.
-
 3. Brian Merchant, “AI Generated Business: The Rise of AGI and the Rush to Find a Working Revenue Model”, AI Now Institute (blog), 21 de noviembre de 2024, disponible en ainowinstitute.org.
-
 4. Unmoored peak: metáfora de Srnicek para describir el clímax de la burbuja de la IA en 2023, cuando las expectativas perdieron su base material; esto es, la IA está “desanclada” de la base que debería sostenerla, las promesas estratosféricas se separaron de sus capacidades reales y limitaciones técnicas. \[N. de T.]
-
 5. Cade Metz, Karen Weise y Tripp Mickle, “AI Start-Ups Face a Rough Financial Reality Check”, The New York Times, 29 de abril de 2024, disponible en nytimes.com.
-
 6. El repositorio de Hugging Face ofrece cientos de miles de modelos de aprendizaje automático diferentes, muchos de los cuales funcionaron durante los últimos años como modelos generativos de IA.
-
 7. Accenture, Technology Vision 2024: Human by Design, 2024, p. 7, disponible en accenture.com.
-
 8. Meredith Ringel Morris y otros, “Levels of AGI for Operationalizing Progress on the Path to AGI”, arXiv, 22 de mayo de 2024, disponible en arxiv.org; Thomas Moynihan, X-Risk: How Humanity Discovered Its Own Extinction, Falmouth, Urbanomic, 2020.
-
 9. James Muldoon, Mark Graham y Callum Cant, Feeding the Machine: The Hidden Human Labour Powering AI, Edimburgo, Canongate, 2024.
-
 10. Conviene aclarar explícitamente que muchos otros actores de la economía geopolítica de la IA quedan, en gran medida, fuera de este libro: desde los esfuerzos internacionales de regulación y los actores de la sociedad civil que defienden sus posturas, hasta los trabajadores que luchan al filo de la transformación del trabajo causada por la IA. Estos grupos en ocasiones pueden ser importantes y realizar aportes significativos, pero un supuesto de este libro es que la historia central de la IA contemporánea puede ser contada haciendo foco en las grandes corporaciones tecnológicas y en las dos principales potencias geopolíticas.
-
 11. Una buena parte de esto se circunscribe al denominado “problema de la alineación” –o, más específicamente, el “problema de la alineación de valores”– que concierne a la forma de garantizar que los sistemas de IA actúen de maneras seguras y beneficiosas. El abordaje normativo que propone este libro apuntará a la pregunta sobre cuáles son los valores con los que debería alinearse la IA y quién toma esas decisiones. Igualmente importantes, aunque no discutidas aquí, son las cuestiones técnicas que atañen a los modos de alinear los sistemas de IA e incluso a la pregunta de si puede alineárselos en absoluto. Ver Stuart J. Russell, Human Compatible: Artificial Intelligence and the Problem of Control, Nueva York, Viking, 2019; Iason Gabriel, “Artificial Intelligence, Values, and Alignment”, Minds and Machines, vol. 30, nº 30, 2020, pp. 411-437; Andy Zou y otros, “Universal and Transferable Adversarial Attacks on Aligned Language Models”, arXiv, 20 de diciembre de 2023; Dan Hendrycks y otros, “Aligning AI With Shared Human Values”, arXiv, 17 de febrero de 2023; Evan Hubinger y otros, “Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training”, arXiv, 12 de enero de 2024; Ryan Greenblatt y otros, “Alignment Faking in Large Language Models”, arXiv, 20 de diciembre de 2024.
-
 12. Alex Krizhevsky, Ilya Sutskever y Geoffrey E. Hinton, “ImageNet Classification with Deep Convolutional Neural Networks”, Communications of the ACM, vol. 60, nº 6, 2017, pp. 84-90.
-
 13. El resumen de los grandes modelos de lenguaje se atiene aquí a lo indispensable, pero en estos artículos hay explicaciones útiles que requieren poco conocimiento técnico: Stephen Wolfram, “What Is ChatGPT Doing… and Why Does It Work?”, Stephen Wolfram Writings (blog), 14 de febrero de 2023, disponible en writings.stephenwolfram.com; Grant Sanderson, “Neural Networks”, 3Blue1Brown, disponible en 3blue1brown.com; “Deep Dive into LLMs like ChatGPT”, 2025, disponible en youtube.com.
-
 14. Ashish Vaswani y otros, “Attention Is All You Need”, arXiv, 12 de junio de 2017.
-
 15. Dieuwertje Luitse y Wiebke Denkena, “The Great Transformer: Examining the Role of Large Language Models in the Political Economy of AI”, Big Data & Society, vol. 8, nº 2, 2021, p. 7.
-
 16. Los modelos fundacionales o foundation models son modelos masivos entrenados en conjuntos de datos o datasets amplios que sirven de base para muy diversas tareas y aplicaciones. \[N. de T.]
-
 17. En 2024, el 74% de los artículos de investigación usó la arquitectura transformer. Air Street Capital, “State of AI Report 2024”, 2024, p. 28, disponible en stateof.ai.
-
 18. El modelo o3 fue el sucesor del modelo o1. El nombre o2 se salteó para evitar posibles problemas vinculados con la empresa de telecomunicaciones del Reino Unido, llamada O2.
-
 19. Este enfoque se basa en el modelo R1 de DeepSeek, que al momento en el que escribo este libro es el más transparente en lo que respecta a la manera en que generó un modelo de razonamiento.
-
 20. “DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning”, 2025, p. 9, disponible en github.com.
-
 21. Shibo Hao y otros, “Training Large Language Models to Reason in a Continuous Latent Space”, arXiv, 9 de diciembre de 2024.
-
 22. Iason Gabriel y otros, “The Ethics of Advanced AI Assistants”, arXiv, 2024, p. 15. Debe notarse que los agentes como se los comprende aquí excluyen a las IA que pudieran establecer sus propios objetivos.
-
 23. Por el momento, las implicancias morales y de seguridad de los sistemas multiagente no se encuentran demasiado desarrolladas.
-
 24. Matei Zaharia y otros, “The Shift from Models to Compound AI Systems”, The Berkeley Artificial Intelligence Research Blog, 18 de febrero de 2024, disponible en bair.berkeley.edu.
-
 25. Por ejemplo, Isaac Ong y otros, “RouteLLM: An Open-Source Framework for Cost-Effective LLM Routing”, LMSYS Org, 1° de julio de 2024, disponible en lmsys.org.
-
 26. Aaron Holmes, “How Microsoft is Trying to Lessen Its Addiction to OpenAI as AI Costs Soar”, The Information, 26 de septiembre de 2023, disponible en theinformation.com.
-
 27. Sergei Glazunov y Mark Brand, “Project Naptime: Evaluating Offensive Security Capabilities of Large Language Models”, Project Zero (blog), 20 de junio de 2024, disponible en googleprojectzero.blogspot.com.
-
 28. Albert Gu y Tri Dao, “Mamba: Linear-Time Sequence Modeling with Selective State Spaces”, arXiv, 31 de mayo de 2024; Maximilian Beck y otros, “xLSTM: Extended Long Short-Term Memory”, arXiv, 6 de diciembre de 2024; Ali Behrouz, Peilin Zhong y Vahab Mirrokni, “Titans: Learning to Memorize at Test Time”, arXiv, 31 de diciembre de 2024.
