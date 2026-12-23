@@ -8,7 +8,7 @@ date: 2026-12-23T11:54:00.000+01:00
 date-updated: 2026-12-23T11:55:00.000+01:00
 article-order: 3
 uid: imperios-silicio
-title: Imperios de silicio (fragmento)
+title: Imperios de silicio. La lucha por el futuro de la IA (fragmento)
 description: Imperios de silicio (fragmento)
 author: Nick Srnicek
 author_uids:
