@@ -12,7 +12,7 @@ title: Imperios de silicio (fragmento)
 description: Imperios de silicio (fragmento)
 author: Nick Srnicek
 author_uids:
-  - cristian-palazzi
+  - nick-srnicek
 cover:
   path: /media/articles/heroes/2.png
   mobile: /media/articles/mobile/2.png
