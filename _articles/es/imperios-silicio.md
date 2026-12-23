@@ -15,7 +15,7 @@ author_uids:
   - cristian-palazzi
 cover:
   path: /media/articles/heroes/2.png
-  mobile: /assets/media/no_image-hero.png
+  mobile: /media/articles/mobile/2.png
   thumbnail: /assets/media/no_image-thumbnail.png
   alt: Nick Srnicek - Caja Negra
   credits: Nick Srnicek - Caja Negra
