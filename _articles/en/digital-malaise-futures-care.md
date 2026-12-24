@@ -9,10 +9,15 @@ date-updated: 2026-12-24T11:22:00.000+01:00
 article-order: 3
 uid: Digital-Malaise-Futures-Care
 title: "From Barcelona to Rabat: Digital Malaise and Futures of Care"
+interviewee: null
 cover:
   path: /media/articles/heroes/captura-de-pantalla-2026-12-24-a-las-11.31.29.png
-  mobile: /assets/media/no_image-hero.png
+  mobile: /media/articles/mobile/captura-de-pantalla-2026-12-24-a-las-11.31.29.png
   thumbnail: /assets/media/no_image-thumbnail.png
+related_article_uids:
+  - LaNuestra-Red-Feminista
+  - AI-dialogue
+  - psicofancia-ia-democracia
 stickers:
   layout: layout-none
   sticker_one_animation: animation-none
