@@ -32,9 +32,11 @@ call_to_action: cta-newsletter
 image:
   path: /media/articles/social/captura-de-pantalla-2026-12-24-a-las-11.58.34.png
 ---
+# “I want to build a future that is worth living in, not one that is just technologically impressive.”
+
 This interview explores how Gitanjali Rao's thinking has evolved as an inventor, the contradictions of artificial intelligence for social good, its potential to strengthen democracy, and the role of younger generations in shaping our technological futures. The central theme is moving from the ability to innovate to the collective power to decide which technologies we need, under what conditions, and which ones we choose to reject.
 
-## **From the desire to invent to the responsibility of innovation**
+## From the desire to invent to the responsibility of innovation
 
 **Cristian Palazzi: We discovered your work during the Mozilla Festival 2026 in Barcelona, where you participated in *Learning Our Inheritance*, an intergenerational conversation about technological legacy. From your perspective, which parts of the technological legacy your generation has inherited should we preserve, which should we transform, and which should we leave behind?**
 
@@ -43,6 +45,10 @@ This interview explores how Gitanjali Rao's thinking has evolved as an inventor,
 But what we need to transform is how we design technology and how we define technological progress. This past summer, I worked at Oxford on an AI tool for biological discovery. One of the most interesting things I found from that experience was that the most sophisticated and complex approaches didn't always produce better outcomes than simpler methods. I think that reflects a much larger issue. We celebrate technological complexity without questioning whether it actually improves someone's life. I want my generation to become better at identifying problems that are worth solving, rather than finding problems to justify technologies we've already developed.
 
 The one thing we should leave behind is the idea that technological innovation is inherently good or inevitable. When I developed Kindly, a tool to help address cyberbullying, I had to recognise that technology could help intervene in a harmful interaction. But it cannot necessarily replace the human interactions, relationships, education and empathy that are needed to understand why cyberbullying happens in the first place. Especially with AI, I worry about how quickly we are moving from automating human labour to automating aspects of the human experience. Our responsibility as a generation is not simply to advance technology, but also to develop the judgement to decide when not to use it. That requires a fundamentally different understanding of what it means to innovate.
+
+{% quote %}
+Our responsibility as a generation is not simply to advance technology, but also to develop the judgement to decide when not to use it.
+{% endquote %}
 
 **Cristian Palazzi: How has your understanding of innovation changed over the years? What ideas about technology have you had to unlearn?**
 
@@ -60,7 +66,7 @@ What actually constitutes emotional distress? How do we understand the differenc
 
 It is something I would absolutely love to revisit. It is one of the reasons I am interested in pursuing further research at the intersection of AI and human health. But I want to approach it alongside clinicians, psychologists and young people themselves, rather than from a purely engineering perspective. I don't think the problem is impossible to solve or unimportant. I think I wasn't yet equipped to address it in the way it deserved. Hopefully, in the next couple of years, you will be able to see something better and stronger that I am proud of.
 
-## **The contradictions of AI for social good: from cyberbullying to gender-based digital violence**
+## The contradictions of AI for social good: from cyberbullying to gender-based digital violence
 
 **Cristian Palazzi: With Kindly, you propose using artificial intelligence to prevent cyberbullying. What role do you think technology can play in helping us learn to care for others?**
 
@@ -69,6 +75,10 @@ It is something I would absolutely love to revisit. It is one of the reasons I a
 The premise behind Kindly was to introduce a moment of reflection. Rather than automatically censoring someone's language or punishing them for saying something hurtful, it gives them the opportunity to reconsider what they are saying. Ultimately, the decision still belongs to the person using it. I wanted to encourage behavioural change rather than simply enforce it. I am also interested in whether the positive effects of technology can extend beyond our interactions with that technology. If someone learns to communicate more thoughtfully through Kindly, can that translate into how they interact with their friends, family or classmates? I think that would be a much more meaningful measure of success than the number of harmful messages the technology prevented.
 
 But we also need to be careful about outsourcing care itself to technology. As AI becomes increasingly capable of simulating empathy, there is a difference between receiving an empathetic response and experiencing the vulnerability of a genuine human relationship. I would like us to develop technologies that make us better at caring for one another, rather than technologies that make caring for one another less necessary.
+
+{% quote %}
+I would like us to develop technologies that make us better at caring for one another, rather than technologies that make caring for one another less necessary.
+{% endquote %}
 
 **Cristian Palazzi: Where would you draw the line between supporting, correcting and monitoring people? How can we navigate that relationship?**
 
@@ -86,7 +96,11 @@ I also think we need to stop placing so much responsibility on the people experi
 
 I think it is important to involve young men in developing solutions rather than only approaching them as potential perpetrators. We need to give them opportunities to discuss the pressures they experience, question the content they consume and develop healthier ideas about masculinity. The goal should not just be to make it harder to harm someone online. It should be to create environments where harming someone no longer earns you the approval of everyone else.
 
-## **From automated care to collective care**
+{% quote %}
+It should be to create environments where harming someone no longer earns you the approval of everyone else.
+{% endquote %}
+
+## From automated care to collective care
 
 **Cristian Palazzi: At a time when more and more young people are turning to artificial intelligence for companionship, advice and emotional support, how can we design technologies that strengthen human relationships rather than replace them?**
 
@@ -100,7 +114,11 @@ From a design perspective, we need to reconsider our metrics of success. Most di
 
 The most successful interaction with a piece of technology might be the one that ends with someone saying, “I'm going to put my phone down and go talk to somebody.” I want to design technologies that make the complexities of human relationships easier to navigate.
 
-## **Artificial intelligence and democracy**
+{% quote %}
+The most successful interaction with a piece of technology might be the one that ends with someone saying, “I'm going to put my phone down and go talk to somebody.”
+{% endquote %}
+
+## Artificial intelligence and democracy
 
 **Cristian Palazzi: Speaking of which, what role could AI play in strengthening democracy, helping us discuss different perspectives, deal with disagreements and make collective decisions?**
 
@@ -109,6 +127,10 @@ The most successful interaction with a piece of technology might be the one that
 But I am also interested in how we might design AI specifically to facilitate disagreement. What would it look like to develop an AI system that helps us understand the strongest version of an argument we disagree with? Not to change our minds, but to make us more informed. I also think there is a danger in treating collective decision-making as an optimisation problem. As an engineer, I am accustomed to defining an objective function and trying to optimise for it. But in a democracy, people don't necessarily agree on what that objective function should be.
 
 AI could help us identify areas of common ground, understand the consequences of different decisions and amplify perspectives that might otherwise be overlooked. But it should not manufacture consensus or erase genuine differences in values. AI should not make disagreement disappear. It should make disagreement more productive. A healthy democracy requires people who can coexist and make collective decisions even when they fundamentally disagree with one another. Connecting this back to what we were discussing earlier, that is a human capacity that we should be using technology to develop, not eliminate.
+
+{% quote %}
+AI should not make disagreement disappear. It should make disagreement more productive.
+{% endquote %}
 
 **Cristian Palazzi: How can we challenge the tendency of AI to reduce different perspectives to a single answer? How could we design technologies that preserve the diversity of those perspectives?**
 
@@ -122,7 +144,11 @@ I would love to see AI tools become better at saying, “Here are three very dif
 
 I also believe that we can never delegate the formation of our own values: what we believe in, who we trust, how we treat other people and what we consider worth fighting for. Otherwise, we risk all becoming the same person. The fact that a decision is uncomfortable does not mean that it should be automated. That discomfort is incredibly important. AI cannot bear the moral consequences of its decisions. Humans can. Therefore, humans must retain that responsibility. I don't think any degree of technological advancement should change that.
 
-## **From technology users to democratic decision-makers**
+{% quote %}
+The fact that a decision is uncomfortable does not mean that it should be automated. That discomfort is incredibly important.
+{% endquote %}
+
+## From technology users to democratic decision-makers
 
 **Cristian Palazzi: Young people are often described as digital natives, but they rarely have real power over the decisions that shape their digital environments. What needs to change for young people to become not just technology users, but active participants in deciding how technology is designed and governed?**
 
@@ -132,6 +158,10 @@ I don't think every young person needs to become an inventor or a computer scien
 
 I often say that a young person's biggest enemy is their own self-doubt. Young people underestimate how valuable their experiences are. You don't need to know how to build a technology to have a say in how it should work.
 
+{% quote %}
+You don't need to know how to build a technology to have a say in how it should work.
+{% endquote %}
+
 **Cristian Palazzi: If young people had real power to imagine and design new technologies, do you think those technologies would be significantly different? What might change if younger generations took on that responsibility?**
 
 **Gitanjali Rao:** I think they would change significantly, but not necessarily in the way we might expect. I don't think we would necessarily build more technologically advanced products. I think we would have very different ideas. Young people are increasingly aware of how exhausting it is to be constantly connected, constantly available and constantly comparing themselves to other people.
@@ -140,7 +170,7 @@ I would be interested in what social media would look like if it were designed b
 
 But I don't want to romanticise my generation either. Young people are not immune to greed, bias or the desire for power. Giving us complete responsibility would not automatically result in better technology. What matters to me is that young people have grown up experiencing both the benefits and the consequences of digital technology. We know what it feels like to have our childhood shaped by it in a way that previous generations didn't.
 
-## **The right to decide our technological futures**
+## The right to decide our technological futures
 
 **Cristian Palazzi: Technological development is often presented as something inevitable. Do you think we should have a collective right to decide which technologies we do not want in our lives?**
 
@@ -149,6 +179,10 @@ But I don't want to romanticise my generation either. Young people are not immun
 I also think individual choice is becoming increasingly insufficient. I can personally decide not to use social media, but that doesn't change the fact that much of my social and professional life depends on it. That is why conversations like this need to happen collectively. Communities should have the opportunity to discuss whether they actually want certain technologies in their schools or workplaces, before their adoption becomes the default.
 
 That doesn't mean we need unanimous agreement on every new innovation, or that we should prevent technological development. But we should provide opportunities to question, limit and, if necessary, reverse the adoption of technologies. As someone who genuinely loves science and technology, I don't see that as being anti-innovation at all. I see it as taking ownership of innovation. We should have as much freedom to reject a technology as we have to create one. Otherwise, we are allowing technology to go ahead of us and determine the kind of society we live in.
+
+{% quote %}
+We should have as much freedom to reject a technology as we have to create one.
+{% endquote %}
 
 **Cristian Palazzi: At Platoniq, we work extensively with participatory processes. If you could bring together an assembly of young people from different parts of the world to discuss the future of AI, what questions would you ask them before designing any technology?**
 

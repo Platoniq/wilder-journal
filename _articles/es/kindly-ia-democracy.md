@@ -35,9 +35,11 @@ call_to_action: cta-newsletter
 image:
   path: /media/articles/social/captura-de-pantalla-2026-12-24-a-las-11.58.34.png
 ---
+# «Quiero construir un futuro en el que merezca la pena vivir, no uno que sea simplemente impresionante desde el punto de vista tecnológico»
+
 Esta entrevista explora cómo ha evolucionado el pensamiento de Gitanjali Rao como inventora, las contradicciones de la inteligencia artificial orientada al bien social, su potencial para fortalecer la democracia y el papel de las generaciones más jóvenes en la construcción de nuestros futuros tecnológicos. El hilo conductor es el paso de la capacidad de innovar al poder colectivo de decidir qué tecnologías necesitamos, en qué condiciones y cuáles elegimos rechazar.
 
-## **Del deseo de inventar a la responsabilidad de innovar**
+## Del deseo de inventar a la responsabilidad de innovar
 
 **Cristian Palazzi: Descubrimos tu trabajo durante el Mozilla Festival 2026 en Barcelona, donde participaste en *Learning Our Inheritance*, una conversación intergeneracional sobre el legado tecnológico. Desde tu perspectiva, ¿qué partes del legado tecnológico que ha heredado tu generación deberíamos preservar, cuáles deberíamos transformar y cuáles deberíamos dejar atrás?**
 
@@ -48,6 +50,10 @@ Pero lo que necesitamos transformar es la manera en que diseñamos la tecnologí
 Lo que deberíamos dejar atrás es la idea de que la innovación tecnológica es intrínsecamente buena o inevitable. Cuando desarrollé Kindly, una herramienta para combatir el ciberacoso, tuve que reconocer que la tecnología podía ayudar a intervenir en una interacción dañina, pero que no necesariamente podía sustituir las interacciones humanas, las relaciones, la educación y la empatía que necesitamos para comprender por qué se produce el ciberacoso.
 
 Especialmente en el ámbito de la inteligencia artificial, me preocupa la rapidez con la que estamos pasando de automatizar el trabajo humano a automatizar aspectos de la propia experiencia humana. Nuestra responsabilidad como generación no consiste simplemente en hacer avanzar la tecnología, sino también en desarrollar el criterio necesario para decidir cuándo no utilizarla. Y eso exige una comprensión radicalmente distinta de lo que significa innovar.
+
+{% quote %}
+Nuestra responsabilidad como generación no consiste simplemente en hacer avanzar la tecnología, sino también en desarrollar el criterio necesario para decidir cuándo no utilizarla.
+{% endquote %}
 
 **Cristian Palazzi: ¿Cómo ha cambiado tu manera de entender la innovación a lo largo de los años? ¿Qué ideas sobre la tecnología has tenido que desaprender?**
 
@@ -73,7 +79,7 @@ Es una cuestión que me encantaría volver a abordar. Es una de las razones por 
 
 No creo que sea un problema imposible de resolver ni que carezca de importancia. Creo que todavía no estaba preparada para abordarlo de la manera que merecía. Espero que, en los próximos años, podáis ver algo mejor, más sólido y de lo que pueda sentirme orgullosa.
 
-## **Las contradicciones de la inteligencia artificial para el bien social: del ciberacoso a las violencias digitales de género**
+## Las contradicciones de la inteligencia artificial para el bien social: del ciberacoso a las violencias digitales de género
 
 **Cristian Palazzi: Con Kindly propones utilizar la inteligencia artificial para prevenir el ciberacoso. ¿Qué papel crees que puede desempeñar la tecnología a la hora de ayudarnos a aprender a cuidar de los demás?**
 
@@ -86,6 +92,10 @@ Quería fomentar un cambio de comportamiento, no simplemente imponerlo. También
 Pero también debemos tener cuidado con la posibilidad de delegar el propio cuidado en la tecnología. A medida que la inteligencia artificial adquiere una mayor capacidad para simular la empatía, debemos recordar que existe una diferencia entre recibir una respuesta empática y experimentar la vulnerabilidad que implica una relación humana auténtica.
 
 Me gustaría que desarrolláramos tecnologías que nos ayudaran a cuidar mejor los unos de los otros, en lugar de tecnologías que hicieran menos necesario que nos cuidáramos mutuamente.
+
+{% quote %}
+Me gustaría que desarrolláramos tecnologías que nos ayudaran a cuidar mejor los unos de los otros, en lugar de tecnologías que hicieran menos necesario que nos cuidáramos mutuamente.
+{% endquote %}
 
 **Cristian Palazzi: ¿Dónde situarías el límite entre acompañar, corregir y vigilar a las personas? ¿Cómo podemos gestionar esa relación?**
 
@@ -113,7 +123,11 @@ Creo que es importante implicar a los chicos jóvenes en el desarrollo de soluci
 
 El objetivo no debería consistir solamente en hacer más difícil que alguien cause daño a otra persona en internet. Debería consistir en crear entornos donde hacer daño a alguien deje de proporcionar la aprobación de los demás.
 
-## **Del cuidado automatizado al cuidado colectivo**
+{% quote %}
+Debería consistir en crear entornos donde hacer daño a alguien deje de proporcionar la aprobación de los demás.
+{% endquote %}
+
+## Del cuidado automatizado al cuidado colectivo
 
 **Cristian Palazzi: En un momento en que cada vez más personas jóvenes recurren a la inteligencia artificial en busca de compañía, consejos y apoyo emocional, ¿cómo podemos diseñar tecnologías que fortalezcan las relaciones humanas en lugar de sustituirlas?**
 
@@ -133,7 +147,11 @@ Quizá la interacción más exitosa con una tecnología sea aquella que termina 
 
 Quiero diseñar tecnologías que nos ayuden a desenvolvernos mejor en la complejidad de las relaciones humanas.
 
-## **Inteligencia artificial y democracia**
+{% quote %}
+Quizá la interacción más exitosa con una tecnología sea aquella que termina con alguien diciendo: «Voy a dejar el móvil y hablar con alguien».
+{% endquote %}
+
+## Inteligencia artificial y democracia
 
 **Cristian Palazzi: Precisamente en relación con esto, ¿qué papel podría desempeñar la inteligencia artificial en el fortalecimiento de la democracia, ayudándonos a discutir diferentes perspectivas, afrontar los desacuerdos y tomar decisiones colectivas?**
 
@@ -152,6 +170,10 @@ La inteligencia artificial podría ayudarnos a identificar puntos de encuentro, 
 La inteligencia artificial no debería hacer desaparecer el desacuerdo. Debería hacerlo más productivo.
 
 Una democracia saludable necesita personas capaces de convivir y tomar decisiones colectivas incluso cuando mantienen profundos desacuerdos entre sí. Volviendo a lo que comentábamos anteriormente, esa es una capacidad humana que deberíamos desarrollar mediante la tecnología, no eliminar.
+
+{% quote %}
+La inteligencia artificial no debería hacer desaparecer el desacuerdo. Debería hacerlo más productivo.
+{% endquote %}
 
 **Cristian Palazzi: ¿Cómo podemos cuestionar la tendencia de la inteligencia artificial a reducir diferentes perspectivas a una única respuesta? ¿Cómo podríamos diseñar tecnologías que preserven la diversidad de esas perspectivas?**
 
@@ -179,7 +201,11 @@ El hecho de que una decisión resulte incómoda no significa que deba automatiza
 
 La inteligencia artificial no puede asumir las consecuencias morales de sus decisiones. Los seres humanos sí podemos. Por tanto, debemos conservar esa responsabilidad. No creo que ningún grado de avance tecnológico deba cambiar eso.
 
-## **De usuarios de tecnología a agentes de decisión democrática**
+{% quote %}
+El hecho de que una decisión resulte incómoda no significa que deba automatizarse. Esa incomodidad es increíblemente importante.
+{% endquote %}
+
+## De usuarios de tecnología a agentes de decisión democrática
 
 **Cristian Palazzi: A menudo se describe a las personas jóvenes como nativas digitales, pero rara vez tienen poder real sobre las decisiones que configuran sus entornos digitales. ¿Qué tendría que cambiar para que las personas jóvenes dejaran de ser únicamente usuarias de tecnología y se convirtieran en participantes activas en las decisiones sobre cómo se diseña y gobierna?**
 
@@ -195,6 +221,10 @@ A menudo digo que el mayor enemigo de una persona joven es su propia falta de co
 
 No necesitas saber cómo construir una tecnología para tener voz en la manera en que debería funcionar.
 
+{% quote %}
+No necesitas saber cómo construir una tecnología para tener voz en la manera en que debería funcionar.
+{% endquote %}
+
 **Cristian Palazzi: Si las personas jóvenes tuvieran un poder real para imaginar y diseñar nuevas tecnologías, ¿crees que esas tecnologías serían significativamente diferentes? ¿Qué podría cambiar si las generaciones más jóvenes asumieran esa responsabilidad?**
 
 **Gitanjali Rao:** Creo que cambiarían significativamente, aunque no necesariamente de la manera que podríamos esperar. No creo que fuéramos a construir productos más avanzados desde el punto de vista tecnológico. Creo que tendríamos ideas muy diferentes.
@@ -207,7 +237,7 @@ Pero tampoco quiero idealizar a mi generación. Las personas jóvenes no somos i
 
 Lo que me parece importante es que las personas jóvenes hemos crecido experimentando tanto los beneficios como las consecuencias de la tecnología digital. Sabemos lo que significa que nuestra infancia haya estado configurada por ella de una manera que las generaciones anteriores no han experimentado.
 
-## **El derecho a decidir nuestros futuros tecnológicos**
+## El derecho a decidir nuestros futuros tecnológicos
 
 **Cristian Palazzi: El desarrollo tecnológico se presenta a menudo como algo inevitable. ¿Crees que deberíamos tener el derecho colectivo a decidir qué tecnologías no queremos en nuestras vidas?**
 
@@ -222,6 +252,10 @@ Eso no significa que necesitemos un acuerdo unánime sobre cada nueva innovació
 Como alguien que ama profundamente la ciencia y la tecnología, no considero que eso sea estar en contra de la innovación. En absoluto. Lo entiendo como una manera de apropiarnos de la innovación, de asumir la capacidad de decidir sobre ella.
 
 Deberíamos tener tanta libertad para rechazar una tecnología como para crearla. De lo contrario, estaremos permitiendo que la tecnología se adelante a nosotros y determine el tipo de sociedad en la que vivimos.
+
+{% quote %}
+Deberíamos tener tanta libertad para rechazar una tecnología como para crearla.
+{% endquote %}
 
 **Cristian Palazzi: En Platoniq trabajamos extensamente con procesos participativos. Si pudieras reunir una asamblea de personas jóvenes de diferentes partes del mundo para deliberar sobre el futuro de la inteligencia artificial, ¿qué preguntas les formularías antes de diseñar cualquier tecnología?**
 
@@ -249,4 +283,4 @@ No quiero que perdamos la alegría de sentirnos comprendidos por otro ser humano
 
 Soy tremendamente optimista respecto a lo que la ciencia y la tecnología pueden llegar a conseguir. De lo contrario, no les habría dedicado una parte tan importante de mi vida. Pero mi optimismo no es incondicional.
 
-**Quiero construir un futuro en el que merezca la pena vivir, no uno que sea simplemente impresionante desde el punto de vista tecnológico.**
+Quiero construir un futuro en el que merezca la pena vivir, no uno que sea simplemente impresionante desde el punto de vista tecnológico.
