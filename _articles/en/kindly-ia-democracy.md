@@ -30,7 +30,7 @@ stickers:
   sticker_two_animation: animation-none
 call_to_action: cta-newsletter
 image:
-  path: /assets/media/no_image-social_media.png
+  path: /media/articles/social/captura-de-pantalla-2026-12-24-a-las-11.58.34.png
 ---
 This interview explores how Gitanjali Rao's thinking has evolved as an inventor, the contradictions of artificial intelligence for social good, its potential to strengthen democracy, and the role of younger generations in shaping our technological futures. The central theme is moving from the ability to innovate to the collective power to decide which technologies we need, under what conditions, and which ones we choose to reject.
 

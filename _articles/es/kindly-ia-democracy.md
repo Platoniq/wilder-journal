@@ -33,7 +33,7 @@ stickers:
   sticker_two_animation: animation-none
 call_to_action: cta-newsletter
 image:
-  path: /assets/media/no_image-social_media.png
+  path: /media/articles/social/captura-de-pantalla-2026-12-24-a-las-11.58.34.png
 ---
 Esta entrevista explora cómo ha evolucionado el pensamiento de Gitanjali Rao como inventora, las contradicciones de la inteligencia artificial orientada al bien social, su potencial para fortalecer la democracia y el papel de las generaciones más jóvenes en la construcción de nuestros futuros tecnológicos. El hilo conductor es el paso de la capacidad de innovar al poder colectivo de decidir qué tecnologías necesitamos, en qué condiciones y cuáles elegimos rechazar.
 
