@@ -8,8 +8,8 @@ date: 2026-12-24T11:57:00.000+01:00
 date-updated: 2026-12-24T11:57:00.000+01:00
 article-order: 2
 uid: Kindly-IA-Democracy
-title: «Quiero construir un futuro en el que merezca la pena vivir, no uno que
-  sea simplemente impresionante desde el punto de vista tecnológico»
+title: '"Quiero construir un futuro en el que merezca la pena vivir, no uno que
+  sea simplemente impresionante desde el punto de vista tecnológico"'
 description: «Quiero construir un futuro en el que merezca la pena vivir, no uno
   que sea simplemente impresionante desde el punto de vista tecnológico»
 author: Cristian Palazzi
