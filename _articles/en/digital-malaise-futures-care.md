@@ -9,6 +9,9 @@ date-updated: 2026-12-24T11:22:00.000+01:00
 article-order: 3
 uid: Digital-Malaise-Futures-Care
 title: "From Barcelona to Rabat: Digital Malaise and Futures of Care"
+author: Rim Hallal & Cristian Palazzi
+author_uids:
+  - cristian-palazzi
 interviewee: null
 cover:
   path: /media/articles/heroes/captura-de-pantalla-2026-12-24-a-las-11.31.29.png
