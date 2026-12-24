@@ -8,7 +8,7 @@ date: 2026-12-24T11:22:00.000+01:00
 date-updated: 2026-12-24T11:22:00.000+01:00
 article-order: 3
 uid: Digital-Malaise-Futures-Care
-title: "From Barcelona to Rabat: Digital Malaise and Futures of Care"
+title: "From Barcelona to Rabat: Digital Discontent and Futures of Care"
 author: Rim Hallal & Cristian Palazzi
 author_uids:
   - cristian-palazzi
