@@ -18,8 +18,12 @@ author_uids:
 interviewee: Gitanjali Rao
 cover:
   path: /media/articles/heroes/captura-de-pantalla-2026-12-24-a-las-11.58.34.png
-  mobile: /assets/media/no_image-hero.png
+  mobile: /media/articles/mobile/captura-de-pantalla-2026-12-24-a-las-11.58.34.png
   thumbnail: /assets/media/no_image-thumbnail.png
+related_article_uids:
+  - chimwemwe_chirwa
+  - late_legislation
+  - democracia-ansiosa
 stickers:
   layout: layout-none
   sticker_one_animation: animation-none
